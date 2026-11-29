@@ -1,549 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Greens Designs</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" href="assets/title.svg" type="image/svg+xml" />
-    <link
-      rel="preload"
-      href="myriad-pro.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greens Designs — Architecture __T__ Interiors</title>
+<meta name="description" content="Greens Designs: the architecture and interior design studio of Islam Hesham. Villas, apartments, hospitality and landscape design in Cairo, Dubai, Riyadh and worldwide.">
+<meta property="og:title" content="Greens Designs · Islam Hesham">
+<meta property="og:description" content="Greens Designs: the architecture and interior design studio of Islam Hesham. Villas, apartments, hospitality and landscape design in Cairo, Dubai, Riyadh and worldwide.">
+<meta property="og:image" content="https://greens-designs.vercel.app/img/heritage.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/mark-dark.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+<header class="hero">
+  <img src="img/hero.jpg" alt="Living room with a sculpted mustard sofa and panelled walls">
+  <div class="in">
+    <h1>Spaces that feel like home. <span class="g">Designed across continents.</span></h1>
+    <p>Architecture, interiors and landscape, from the first sketch to the finished space. Studio in Cairo, projects in Dubai, Riyadh, Kuwait and around the world.</p>
+    <div class="cta"><a class="btn solid" href="#start">Start your project</a><a class="btn" href="work.html">View the work</a></div>
+  </div>
+</header>
+<div class="strip" aria-label="Where we have worked"><div class="track"></div></div>
 
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
-    ></script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<section class="band"><div class="wrap intro">
+  <div class="rv">
+    <div class="eyebrow">The studio</div>
+    <h2 style="margin-top:14px">Elegant, personal, <span class="hl">unmistakably unique.</span></h2>
+    <p class="lead">Greens Designs is the design studio of architect Islam Hesham. Every project is shaped by the client's story and by lessons gathered in cities around the world, then carried step by step from concept to a space ready to live in.</p>
+  </div>
+  <div class="stats rv">
+    <div><b>50+</b><small>projects delivered</small></div>
+    <div><b>10+</b><small>years of practice</small></div>
+    <div><b>5</b><small>continents</small></div>
+  </div>
+</div></section>
 
-    <script defer src="script.js"></script>
-    <script defer src="content.js"></script>
-  </head>
-  <body>
-    <div class="bg-img"></div>
-    <div class="menubarPage">
-      <div class="header">
-        <div class="logo">
-          <a href="/index.html"
-            ><img loading="lazy" decoding="async" src="assets/logo.png" alt=""
-          /></a>
-        </div>
-        <div class="cross-icon"><ion-icon name="close-outline"></ion-icon></div>
-      </div>
-      <div class="nav">
-        <div class="nav_links">
-          <li>
-            <a href="/process.html">We Are</a>
-          </li>
-          <li>
-            <a href="/process.html">What We Do</a>
-          </li>
-          <li>
-            <a href="works.html">Our Work</a>
-          </li>
+<section class="feature" aria-label="Featured project">
+  <a class="pic" href="project.html#heritage"><img src="img/heritage.jpg" alt="A Heritage Residence, Dubai"></a>
+  <div class="txt rv">
+    <div class="eyebrow" style="color:var(--green)">Featured project</div>
+    <h2>A Heritage Residence</h2>
+    <div class="meta"><span>Dubai, UAE</span><span>2026</span><span>400 m² · single floor</span></div>
+    <p>A beachfront home for a family of three, reimagined in a new Indian contemporary language: heritage honoured, never repeated.</p>
+    <div class="thumbs"><img src="img/heritage/h2.jpg" alt=""><img src="img/heritage/h1.jpg" alt=""><img src="img/heritage/h5.jpg" alt=""><img src="img/heritage/h7.jpg" alt=""></div>
+    <a class="btn" href="project.html#heritage" style="align-self:start">See the full project</a>
+  </div>
+</section>
 
-          <li>
-            <a href="#">Our Humans</a>
-          </li>
+<section class="band"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">Portfolio</div><h2 style="margin-top:14px">Selected work</h2></div><a class="btn" href="work.html">All 39 projects →</a></div>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-          <li>
-            <a href="contact-us.html">Talk to Us</a>
-          </li>
-        </div>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">From sketch to space</div><h2 style="margin-top:14px">Every space starts as a line on paper.</h2></div>
+  <p class="lead" style="margin:0;max-width:44ch">Drag the handle to move from the first sketch to the finished design of A Heritage Residence.</p></div>
+  <div class="ba" id="ba" style="--p:50%">
+    <img src="img/heritage/h3.jpg" alt="Finished living room render, A Heritage Residence">
+    <img class="sk" src="img/heritage/h3-sketch.jpg" alt="Pencil sketch of the same living room">
+    <span class="lab l">Sketch</span><span class="lab r">Space</span>
+    <div class="handle" aria-hidden="true"><span>⟷</span></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare sketch and final design" id="baR">
+  </div>
+</div></section>
 
-        <div class="nav_info">
-          <ul>
-            <p>Address</p>
-            <li>Address</li>
-          </ul>
+<section class="designer">
+  <div class="pic"><img src="img/designer.jpg" alt="Portrait of architect Islam Hesham"></div>
+  <div class="txt rv">
+    <div><h2>Islam Hesham</h2><div class="role">Architect &amp; Interior Designer · Founder</div></div>
+    <blockquote>Designed across continents. Crafted to feel like home.</blockquote>
+    <p>An Egyptian architect and interior designer whose work has travelled from Cairo to Dubai, Riyadh and Kuwait, and on to the United States, Canada, Australia and Europe.</p>
+    <a class="btn solid" href="designer.html" style="align-self:start">Meet the designer</a>
+  </div>
+</section>
 
-          <ul>
-            <p>Socials</p>
+<section class="band"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">Services</div><h2 style="margin-top:14px">What we design</h2></div><a class="btn" href="studio.html">Services &amp; process →</a></div>
+  <div class="svc" id="svc"></div>
+</div></section>
 
-            <a href="https://www.instagram.com/greens.designs/?hl=en"
-              >Instagram</a
-            >
-            <a href="https://www.linkedin.com/company/greensdesigns/"
-              >Linkedin</a
-            >
-            <a href="https://www.facebook.com/greensdesign0/">Facebook</a>
-          </ul>
+<section class="band" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap faqw">
+  <div><div class="eyebrow">Good to know</div><h2 style="margin-top:14px">Questions clients ask</h2>
+  <p class="lead">Anything else? Ask us on WhatsApp and Islam will answer personally.</p></div>
+  <div class="faq" id="faq"></div>
+</div></section>
+<section class="band" id="start"><div class="wrap contact">
+  <div class="side rv">
+    <div class="eyebrow">Start your project</div>
+    <h2>Have a space in mind? <span class="gi">Let's design it together.</span></h2>
+    <p class="lead" style="margin:0">Share a few details and we will reply within one working day with next steps and a first idea of scope.</p>
+    <div class="mini"><img src="img/designer2.jpg" alt="Islam Hesham"><div><b>Islam Hesham</b><br><span style="color:var(--mute)">Usually replies the same day</span></div></div>
+    <a class="btn" href="https://wa.me/201021400679" style="align-self:start">Prefer WhatsApp? +20 102 140 0679</a>
+  </div>
+  <form id="form" novalidate>
+    <label>Full name<input required autocomplete="name"></label>
+    <label>WhatsApp number<input required type="tel" autocomplete="tel" placeholder="+20 …"></label>
+    <label>Email<input type="email" autocomplete="email"></label>
+    <label>Project location<input placeholder="e.g. New Cairo, Dubai"></label>
+    <label>Project type<select><option>Apartment interior</option><option>Villa / house</option><option>Finishing (تشطيب)</option><option>Commercial / office</option><option>Hospitality</option><option>Landscape</option><option>Architecture / new build</option><option>Permit drawings</option></select></label>
+    <label>Area (m²)<input inputmode="numeric" placeholder="e.g. 180"></label>
+    <label>Budget range<select><option>Not sure yet</option><option>Under 500k EGP</option><option>500k – 1.5M EGP</option><option>1.5M – 5M EGP</option><option>Above 5M EGP</option><option>Gulf / USD project</option></select></label>
+    <label>When do you want to start?<select><option>Immediately</option><option>Within 1–3 months</option><option>3–6 months</option><option>Just exploring</option></select></label>
+    <label class="full">Tell us more<textarea placeholder="Style you like, rooms involved, anything special"></textarea></label>
+    <button class="btn solid" type="submit">Send my project details</button>
+    <div class="ok" id="ok" role="status">Thank you. On the live site this goes straight to your Google Sheet and you get an email alert.</div>
+  </form>
+</div></section>
 
-          <ul>
-            <p>Contact Us</p>
 
-            <a href="tel:+201021400679">Call us at +201021400679</a>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="container">
-      <!-- SECTION! -->
-      <div class="section1">
-        <div class="header">
-          <div class="logo">
-            <a href="#"
-              ><img
-                loading="lazy"
-                decoding="async"
-                src="assets/logo.png"
-                alt=""
-            /></a>
-          </div>
-          <div class="menubar"><ion-icon name="menu-outline"></ion-icon></div>
-        </div>
-        <p class="title-primary">
-          AN <span class="bg-green">INTERNATIONAL</span> DESIGN OFFICE
-          <br />
-          WORKING ACROSS
-          <span class="underline arch-highlight">ARCHITECTURE</span>,<br />
-          <span class="underline land-highlight">LANDSCAPING</span>&
-          <span class="underline int-highlight">INTERIOR DESIGN.</span>
-        </p>
-        <div class="section1-img">
-          <img src="assets/Get Inspired images/img5.jpg" alt="section1img" />
-        </div>
-      </div>
-      <!-- SECTION2 -->
-      <div class="section2">
-        <div class="titles">
-          <p class="title-primary">
-            WE SEEK TP CREATE <span class="bg-green">GENUINE SPACES</span> THAT
-            <br />
-            SHOWCASE OUR DESIGN BELIEFS THROUGH OUR
-            <span class="bg-green">CLIENT’S VISION</span>.
-          </p>
-
-          <p class="title-secondary max-width">
-            GREENS DESIGNS is an architecture and design studio of creatives
-            dedicated to producing cohesively considerate and effective designs
-            on a diverse array of projects.
-          </p>
-        </div>
-
-        <div class="slider-container">
-          <div class="header2">
-            <p class="title-primary">
-              OUR WORK — A FEW SELECT <br />
-              PROJECTS
-            </p>
-            <a class="link" href="/works.html"
-              >VIEW ALL PROJECTS <i class="fa fa-long-arrow-alt-right ps-3"></i>
-            </a>
-          </div>
-          <div class="swiper">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=interiorCategory"
-                  class="slide-container project Interior-section"
-                >
-                  <div class="fade">
-                    <p class="title-secondary">INTERIOR</p>
-                    <p class="title-primary">INTERIOR DESIGN</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/Interior (2).jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=landscapeCategory"
-                  class="slide-container project landscape-section"
-                >
-                  <div class="fade">
-                    <p class="title-secondary">LANDSCAPE</p>
-                    <p class="title-primary">LANDSCAPE DESIGN</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/landscape.jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=interiorCategory"
-                  class="slide-container project Interior-section"
-                >
-                  <div class="fade">
-                    <p class="title-secondary">INTERIOR</p>
-                    <p class="title-primary">INTERIOR DESIGN</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/Office.jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=uniqeCategory"
-                  class="slide-container project residential-section"
-                >
-                  <div class="fade">
-                    <p class="title-primary">UNIQUE DESIGNS</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/Residential.jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=commercialCategory"
-                  class="slide-container project commercial-section"
-                >
-                  <div class="fade">
-                    <p class="title-secondary">COMMERCIAL</p>
-                    <p class="title-primary">COMMERCIAL DESIGN</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/Resort.jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-              <div class="swiper-slide">
-                <a
-                  href="works.html?type=architectureCategory"
-                  class="slide-container project architecture-section"
-                >
-                  <div class="fade">
-                    <p class="title-secondary">ARCHITECTURE</p>
-                    <p class="title-primary">ARCHITECTURE DESIGN</p>
-                  </div>
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    src="assets/Main Home page shots/Commercial.jpg"
-                    alt=""
-                  />
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="about">
-            <div class="info-item">
-              <p class="title-primary">
-                OVER 50+ <br />
-                PROJECTS <br />
-                DELIVERED
-              </p>
-              <p>
-                For each project, we seek tp create genuine spaces that showcase
-                our design belifes through our client's vision.
-              </p>
-            </div>
-            <div class="info-item">
-              <p class="title-primary">
-                5+<br />
-                YEARS
-                <br />
-              </p>
-              <p>
-                Powered by Architects, Designers, Creators & Visionaries – but
-                most all Humans.
-              </p>
-            </div>
-            <div class="info-item">
-              <p class="title-primary">
-                60+ <br />
-                PARTNERS <br />
-              </p>
-              <p>
-                Collaboration will forever be one of our core values and
-                strengths.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- GALLERY -->
-      <div class="gallery">
-        <p class="title-primary">GET INSPIRED</p>
-
-        <div class="wins-content" data-direction="right">
-          <div class="scroller_inner">
-            <div class="form1">
-              <div>
-                <img src="assets/Get Inspired images/img1.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img2.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form2">
-              <div>
-                <img src="assets/Get Inspired images/img3.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img4.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form1">
-              <div>
-                <img src="assets/Get Inspired images/img5.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img6.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form2">
-              <div>
-                <img src="assets/Get Inspired images/img7.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img8.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form1">
-              <div>
-                <img src="assets/Get Inspired images/img9.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img10.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form2">
-              <div>
-                <img src="assets/Get Inspired images/img11.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img12.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form1">
-              <div>
-                <img src="assets/Get Inspired images/img13.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img14.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form2">
-              <div>
-                <img src="assets/Get Inspired images/img15.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img17.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form1">
-              <div>
-                <img src="assets/Get Inspired images/img18.jpg" alt="img" />
-              </div>
-              <div>
-                <img src="assets/Get Inspired images/img19.jpg" alt="img" />
-              </div>
-            </div>
-            <div class="form2">
-              <div>
-                <img src="assets/Get Inspired images/img20.jpg" alt="img" />
-              </div>
-              <div>
-                <img
-                  loading="lazy"
-                  decoding="async"
-                  src="assets/section1img.jpg"
-                  alt="img"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- SECTION3 -->
-      <div class="section3">
-        <div class="titles">
-          <p class="title-primary">
-            WE’RE <span class="bg-green"> UNIQUE & DIFFERENT </span> IT’S FUN.
-          </p>
-
-          <p class="title-secondary">
-            Rather that showcasing just services, our unconventional projects
-            were created to reflect the language of our design process &
-            lifestyle.
-          </p>
-          <a class="link" href="#"
-            >LEARN MORE ABOUT OUR PROJECTS
-            <i class="fa fa-long-arrow-alt-right ps-3"></i>
-          </a>
-        </div>
-
-        <div class="studios">
-          <p class="title-primary">GREENS Process</p>
-          <div class="header2">
-            <p class="title-primary">
-              To excel in the creative realm, designers shouldn’t be constrained
-              to a singular expertise
-            </p>
-            <a class="link" href="#"
-              >LEARN MORE ABOUT OUR PROCESS
-              <i class="fa fa-long-arrow-alt-right ps-3"></i>
-            </a>
-          </div>
-          <div class="line"></div>
-          <div class="about">
-            <div class="info-item">
-              <p class="title-primary">
-                01. <br />
-                CONNECT
-              </p>
-              <p>
-                The process is consistent foe every client, whether you’re
-                looking to create a new restaurant concept or a 200 mixed-use
-                urban infill development.
-              </p>
-            </div>
-            <div class="info-item">
-              <p class="title-primary">
-                02. <br />
-                GENERATE
-              </p>
-              <p>
-                Based on the communicated intent and understanding of the
-                project and pursed direction of the design, we’ll get to the
-                drawing board.
-              </p>
-            </div>
-            <div class="info-item">
-              <p class="title-primary">
-                03. <br />
-                MANAGE
-              </p>
-              <p>
-                We understand that the process of design and building is complex
-                and lengthy, and in most practices, the system behind them are
-                outdated.
-              </p>
-            </div>
-            <div class="info-item">
-              <p class="title-primary">
-                04. <br />
-                CREATE
-              </p>
-              <p>
-                With thorough due-diligence, an effective and responsive design
-                solution, and our implemented communication and management
-                systems, we’ve streamlined the creation and production through
-                efficiencies in global support.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- FOOTER -->
-      <div class="footer">
-        <p class="title-primary">
-          DO YOU HAVE A PROJECT OR AN IDEA?<br />
-          SHARE YOU VISION WITH US.
-        </p>
-        <div class="header2">
-          <p class="title-primary">
-            Get in touch with our team, tell us details about your project and
-            we'll help you reach your destination.
-          </p>
-          <a class="link" href="contact-us.html"
-            >TALK TO US
-            <i class="fa fa-long-arrow-alt-right ps-3"></i>
-          </a>
-        </div>
-        <div class="line"></div>
-        <div class="links">
-          <div class="link-item">
-            <div><span>GREENS</span> DESIGNS</div>
-          </div>
-          <div class="link-item">
-            <p>Our Address</p>
-            <ul>
-              Madenah Al araes St- AL Ahram
-              <br />
-              Giza Thaltha,<br />
-              Giza Governorate, Egypt 12556
-            </ul>
-          </div>
-
-          <div class="link-item">
-            <p>Links</p>
-            <ul>
-              <a href="/process.html">We Are</a>
-              <a href="/process.html">What We Do</a>
-              <a href="works.html">Our Work</a>
-              <a href="#">Our Humans</a>
-              <a href="contact-us.html">Talk to Us</a>
-            </ul>
-          </div>
-          <div class="link-item">
-            <p>Follow us</p>
-            <ul>
-              <a href="https://www.instagram.com/greens.designs/?hl=en"
-                ><ion-icon name="logo-instagram"></ion-icon
-              ></a>
-              <a href="https://www.facebook.com/greensdesign0/"
-                ><ion-icon name="logo-facebook"></ion-icon
-              ></a>
-              <a href="mailto:greensdesign0@gmail.com"
-                ><ion-icon name="mail-outline"></ion-icon
-              ></a>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script>
-      const swiper = new Swiper(".swiper", {
-        direction: "horizontal",
-        loop: true,
-        slidesPerView: 1,
-        spaceBetween: 20,
-
-        pagination: {
-          el: ".swiper-pagination",
-        },
-        autoplay: {
-          delay: 3000,
-          disableOnInteraction: false,
-        },
-        breakpoints: {
-          1200: {
-            slidesPerView: 3,
-          },
-          750: {
-            slidesPerView: 2,
-          },
-        },
-      });
-    </script>
-  </body>
-</html>
+<script src="data.js"></script><script src="site.js"></script>
+<script>{
+const pick=["heritage","theresort","tulumhotel","bohemianapartment","palace","fashionhouse","theboss","sheikhahmad"];
+const wide=[0,1,5,6];
+document.getElementById('grid').innerHTML=pick.map(k=>PROJECTS.find(p=>p.k===k)).filter(Boolean).map((p,i)=>GD.tile(p,wide.includes(i))).join('');
+GD.reveal();}</script>
+</body></html>
